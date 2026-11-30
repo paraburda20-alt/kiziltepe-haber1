@@ -4514,6 +4514,24 @@
   },
   "logs": [
     {
+      "id": "in1g64ns8",
+      "timestamp": "2026-11-30T02:49:49.892Z",
+      "message": "Tarama hatası: Google News RSS feed error: Status 503",
+      "type": "error"
+    },
+    {
+      "id": "j63s2bw9v",
+      "timestamp": "2026-11-30T02:49:40.669Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "h3a7emg0t",
+      "timestamp": "2026-11-30T02:49:40.660Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "4phttwb20",
       "timestamp": "2026-11-29T21:05:40.806Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de kontrolden çıkan oto...\"",
@@ -5393,24 +5411,6 @@
       "id": "vhb3zlsob",
       "timestamp": "2026-11-25T04:27:56.382Z",
       "message": "Telegram bildirimi gönderildi: \"SARI, KIZILTEPE İLÇEMİZDE BULUNAN KIRSAL...\"",
-      "type": "info"
-    },
-    {
-      "id": "f51sdu4cu",
-      "timestamp": "2026-11-25T04:27:55.734Z",
-      "message": "Telegram bildirimi gönderildi: \"Abdullah Öcalan'dan Kızıltepe Belediyesi...\"",
-      "type": "info"
-    },
-    {
-      "id": "aogz9q9mz",
-      "timestamp": "2026-11-25T04:27:55.101Z",
-      "message": "Telegram bildirimi gönderildi: \"Fesih Bozan’dan Kızıltepe’nin Altyapı ve...\"",
-      "type": "info"
-    },
-    {
-      "id": "h0wh53bb7",
-      "timestamp": "2026-11-25T04:27:54.463Z",
-      "message": "Telegram bildirimi gönderildi: \"ÖĞRETMENİM BENİ EĞİT AMA ÖĞÜTME...\"",
       "type": "info"
     }
   ]
