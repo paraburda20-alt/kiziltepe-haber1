@@ -4509,10 +4509,46 @@
     "enableTelegram": false,
     "discordWebhook": "",
     "enableDiscord": false,
-    "lastMorningReportDate": "2026-12-04",
+    "lastMorningReportDate": "2026-12-05",
     "lastPharmaciesDate": "2026-12-04"
   },
   "logs": [
+    {
+      "id": "giiohyrtw",
+      "timestamp": "2026-12-05T09:40:36.174Z",
+      "message": "Günlük sabah raporu başarıyla gönderildi.",
+      "type": "info"
+    },
+    {
+      "id": "gdp25wvv4",
+      "timestamp": "2026-12-05T09:40:35.299Z",
+      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "dfh2enkrm",
+      "timestamp": "2026-12-05T09:40:35.294Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "upufdysen",
+      "timestamp": "2026-12-05T09:40:35.285Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "za7dji1ai",
+      "timestamp": "2026-12-05T09:40:34.760Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "l3xa032tn",
+      "timestamp": "2026-12-05T09:40:34.751Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "b9e2njhub",
       "timestamp": "2026-12-05T01:29:31.291Z",
@@ -5375,42 +5411,6 @@
       "id": "mlwtpl45a",
       "timestamp": "2026-12-01T03:27:39.276Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin’de takla atan otomobildeki 2 kişi...\"",
-      "type": "info"
-    },
-    {
-      "id": "dvdg885rb",
-      "timestamp": "2026-12-01T03:27:38.639Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de kontrolden çıkan otomobil takl...\"",
-      "type": "info"
-    },
-    {
-      "id": "7fdj4wi32",
-      "timestamp": "2026-12-01T03:27:38.000Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'deki feci kazada bir genç ağır ya...\"",
-      "type": "info"
-    },
-    {
-      "id": "6rz9d24j8",
-      "timestamp": "2026-12-01T03:27:37.358Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de takla atan otomobildeki 2 kişi...\"",
-      "type": "info"
-    },
-    {
-      "id": "iarreh35m",
-      "timestamp": "2026-12-01T03:27:36.846Z",
-      "message": "16 adet yeni haber için bildirimler gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "32h4yanvm",
-      "timestamp": "2026-12-01T03:27:36.838Z",
-      "message": "Veritabanına 16 adet yeni haber eklendi.",
-      "type": "info"
-    },
-    {
-      "id": "v989fatri",
-      "timestamp": "2026-12-01T03:27:36.819Z",
-      "message": "Tarama tamamlandı. Google News üzerinde 75 adet haber başlığı bulundu.",
       "type": "info"
     }
   ]
