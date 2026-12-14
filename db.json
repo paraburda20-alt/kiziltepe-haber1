@@ -1,6 +1,105 @@
 {
   "articles": [
     {
+      "title": "Vefat: Abdülkadir Kaygısız",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4ydHBXTnJnT0VWa2Y4cVMxeGFHMmNhbkhZVEZhSG5NLThOQ0t5Um9nRmVzVEhzNkJKd040RWlwTmQ1OGwwOWM5RXpaSkZULWx6dl83WFM2VlNuWHpOUXlPZnRLYlNveVlkTEc2c2lSWThUMnM?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 18:06:55 GMT",
+      "guid": "CBMic0FVX3lxTE4ydHBXTnJnT0VWa2Y4cVMxeGFHMmNhbkhZVEZhSG5NLThOQ0t5Um9nRmVzVEhzNkJKd040RWlwTmQ1OGwwOWM5RXpaSkZULWx6dl83WFM2VlNuWHpOUXlPZnRLYlNveVlkTEc2c2lSWThUMnM",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMic0FVX3lxTE4ydHBXTnJnT0VWa2Y4cVMxeGFHMmNhbkhZVEZhSG5NLThOQ0t5Um9nRmVzVEhzNkJKd040RWlwTmQ1OGwwOWM5RXpaSkZULWx6dl83WFM2VlNuWHpOUXlPZnRLYlNveVlkTEc2c2lSWThUMnM",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Vefat: Şemsa Çeçen",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oSFRGY05IOE95MHV3OV9YanVJYTBSSlFybUVVeTZaZjRBUU1makNHM094czJ4OC1hUVV2WldUWWZoZVdqMml0SkhYQ25xY3ZaYWRxVW5KSldhdUIxMndoRVlVaG4zUmFR?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 17:21:16 GMT",
+      "guid": "CBMiaEFVX3lxTE9oSFRGY05IOE95MHV3OV9YanVJYTBSSlFybUVVeTZaZjRBUU1makNHM094czJ4OC1hUVV2WldUWWZoZVdqMml0SkhYQ25xY3ZaYWRxVW5KSldhdUIxMndoRVlVaG4zUmFR",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMiaEFVX3lxTE9oSFRGY05IOE95MHV3OV9YanVJYTBSSlFybUVVeTZaZjRBUU1makNHM094czJ4OC1hUVV2WldUWWZoZVdqMml0SkhYQ25xY3ZaYWRxVW5KSldhdUIxMndoRVlVaG4zUmFR",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Mardin 1969 Spor, Sarıyer Maçı Hazırlıklarına Başladı",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnM1SFZwSWwxa2RJc0JMMmxsMTF3em1xVXF0cXl2bWF5MjdjQU45bTUtU0k0bHVzWTdVX3RwQ2pCWVRMbjA5aVNNOXJNRlJDQzl1YXNLRnJ2RC05MVBqRXFQX18wbVBXOWREWUxZVENFQmd5ZlFTQVdxTW9ER3RqR0swNkZaaGw2aUFvUURvUmVCR1MzZ0dF?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 16:57:34 GMT",
+      "guid": "CBMilwFBVV95cUxOZnM1SFZwSWwxa2RJc0JMMmxsMTF3em1xVXF0cXl2bWF5MjdjQU45bTUtU0k0bHVzWTdVX3RwQ2pCWVRMbjA5aVNNOXJNRlJDQzl1YXNLRnJ2RC05MVBqRXFQX18wbVBXOWREWUxZVENFQmd5ZlFTQVdxTW9ER3RqR0swNkZaaGw2aUFvUURvUmVCR1MzZ0dF",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMilwFBVV95cUxOZnM1SFZwSWwxa2RJc0JMMmxsMTF3em1xVXF0cXl2bWF5MjdjQU45bTUtU0k0bHVzWTdVX3RwQ2pCWVRMbjA5aVNNOXJNRlJDQzl1YXNLRnJ2RC05MVBqRXFQX18wbVBXOWREWUxZVENFQmd5ZlFTQVdxTW9ER3RqR0swNkZaaGw2aUFvUURvUmVCR1MzZ0dF",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Kızıltepe’de bütçe protestosu: Çiftçiler traktörleriyle sokağa çıktı",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQk5oTFltcXBtY3RhaGFOR2pOZTduUDJXZlZucjZ3cWFYeEFLeE5jUXd1SzFHX3dLdmtMajBrb3plSG90ak41eEtMS0QyLWlWVnQwemwtUEwwMnNGWHRkeXZ0RVA4d3czT1dERkhjVU9DSTRxcFNlNUtxMjdMQWhMX0RwOG9vb1daRjkwd20xTFVqeTBHWTNWcVNKZC1nY0V5eHFhOUloZEVrSTBNSG1Idi1OZ0Z5Uy1UeldlU0U1YTlEZ0MzRHVXU3NLRjZ0aGVMWjdrSjRRVUhMWUZPOXJWbWJJNFFJQjJFMGFHb2ZEdkpKX2hhVm1ZU2RKajdUTnNiNmdjU0pOYw?oc=5",
+      "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "guid": "CBMihwJBVV95cUxQQk5oTFltcXBtY3RhaGFOR2pOZTduUDJXZlZucjZ3cWFYeEFLeE5jUXd1SzFHX3dLdmtMajBrb3plSG90ak41eEtMS0QyLWlWVnQwemwtUEwwMnNGWHRkeXZ0RVA4d3czT1dERkhjVU9DSTRxcFNlNUtxMjdMQWhMX0RwOG9vb1daRjkwd20xTFVqeTBHWTNWcVNKZC1nY0V5eHFhOUloZEVrSTBNSG1Idi1OZ0Z5Uy1UeldlU0U1YTlEZ0MzRHVXU3NLRjZ0aGVMWjdrSjRRVUhMWUZPOXJWbWJJNFFJQjJFMGFHb2ZEdkpKX2hhVm1ZU2RKajdUTnNiNmdjU0pOYw",
+      "source": "Rudaw",
+      "id": "CBMihwJBVV95cUxQQk5oTFltcXBtY3RhaGFOR2pOZTduUDJXZlZucjZ3cWFYeEFLeE5jUXd1SzFHX3dLdmtMajBrb3plSG90ak41eEtMS0QyLWlWVnQwemwtUEwwMnNGWHRkeXZ0RVA4d3czT1dERkhjVU9DSTRxcFNlNUtxMjdMQWhMX0RwOG9vb1daRjkwd20xTFVqeTBHWTNWcVNKZC1nY0V5eHFhOUloZEVrSTBNSG1Idi1OZ0Z5Uy1UeldlU0U1YTlEZ0MzRHVXU3NLRjZ0aGVMWjdrSjRRVUhMWUZPOXJWbWJJNFFJQjJFMGFHb2ZEdkpKX2hhVm1ZU2RKajdUTnNiNmdjU0pOYw",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Mardin'de 5 ayda hafız olan öğrenci umre ile ödüllendirildi",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ04wNlo5WmhfQ1ZlSE5iRE5BZFk2akwwTURnUFk2dTMzWVoxOHBxV0R6OGp5UXhqd0hnTFFrZUlSOXgwQXNjU09PTDdxX0YxREVWUXpfUUhhdmR0QlY2NC1PcTBtY0Mzc0RQbU1zYWpscFJKcXhXQ180THFNZm1NS3c2ZGhheURCZHYwTzNjZXpHcWpoemd6MG8yeXhqTVdjYng0VUpkZEljV3REX09lQndrQmZjQ3dQd1pVSUE3RQ?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 11:05:00 GMT",
+      "guid": "CBMivwFBVV95cUxPZ04wNlo5WmhfQ1ZlSE5iRE5BZFk2akwwTURnUFk2dTMzWVoxOHBxV0R6OGp5UXhqd0hnTFFrZUlSOXgwQXNjU09PTDdxX0YxREVWUXpfUUhhdmR0QlY2NC1PcTBtY0Mzc0RQbU1zYWpscFJKcXhXQ180THFNZm1NS3c2ZGhheURCZHYwTzNjZXpHcWpoemd6MG8yeXhqTVdjYng0VUpkZEljV3REX09lQndrQmZjQ3dQd1pVSUE3RQ",
+      "source": "Habertürk",
+      "id": "CBMivwFBVV95cUxPZ04wNlo5WmhfQ1ZlSE5iRE5BZFk2akwwTURnUFk2dTMzWVoxOHBxV0R6OGp5UXhqd0hnTFFrZUlSOXgwQXNjU09PTDdxX0YxREVWUXpfUUhhdmR0QlY2NC1PcTBtY0Mzc0RQbU1zYWpscFJKcXhXQ180THFNZm1NS3c2ZGhheURCZHYwTzNjZXpHcWpoemd6MG8yeXhqTVdjYng0VUpkZEljV3REX09lQndrQmZjQ3dQd1pVSUE3RQ",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "SON DAKİKA: Mardin Kızıltepe'de cinayet... Silahlı kavgada 1 ölü, 3 yaralı",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzl4cGpwdFFBSU02VUIzT3hsNVROdDVnMWhIQV9CSkgwZ1V2WUpxYTdncTE3UUJOc1B1MGxLQzloNUhLdkNzMEZPNnhwZUJvRmUxYTU3VnNqV2RwM3B2cUYxWFpySlMtcGpZWWFKODFUbzRxWTFUdDBNTnJxUmFLVzRqZmxYSkhQQzVnbmlIQ3YxcnVZWXU5Wm44bTVMamRp?oc=5",
+      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "guid": "CBMioAFBVV95cUxPYzl4cGpwdFFBSU02VUIzT3hsNVROdDVnMWhIQV9CSkgwZ1V2WUpxYTdncTE3UUJOc1B1MGxLQzloNUhLdkNzMEZPNnhwZUJvRmUxYTU3VnNqV2RwM3B2cUYxWFpySlMtcGpZWWFKODFUbzRxWTFUdDBNTnJxUmFLVzRqZmxYSkhQQzVnbmlIQ3YxcnVZWXU5Wm44bTVMamRp",
+      "source": "24 Saat Gazetesi",
+      "id": "CBMioAFBVV95cUxPYzl4cGpwdFFBSU02VUIzT3hsNVROdDVnMWhIQV9CSkgwZ1V2WUpxYTdncTE3UUJOc1B1MGxLQzloNUhLdkNzMEZPNnhwZUJvRmUxYTU3VnNqV2RwM3B2cUYxWFpySlMtcGpZWWFKODFUbzRxWTFUdDBNTnJxUmFLVzRqZmxYSkhQQzVnbmlIQ3YxcnVZWXU5Wm44bTVMamRp",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Mardin’de aynı tarla 5’inci kez kundaklandı",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnJXemRrSWMyMVZmRFhVSktXTExlMjdPY0h4R2k5cGxZcllSZDRKTlNTNTBEbG52QjlVSDlNWllGQTFLTE81SUFrR2dmVTZ6QTNPVzJEWTFNZHdhQXdJZm8tekFBa0ZzOWRSellqTXR0OFBLSndCaUhTcl9CaVBoVmU2ME5uWFZCVXRDTVVR0gGWAUFVX3lxTE96cUJTNGZJcTR6U1JLQzBWQ2p1eXJLSmpDTjNYMzVSVDhwd2xIcS16T2VRSzNFeU1tOFpfSDJ1S3NwRHZzTlY5UEdockVDdHlHV0VBOUdSdGdrc1ZONWtKWElqaXFhYmhlal80dVJGN2FncXNXdk5yX2JnMGJUTFoxcVE0aEhmYkZiay1jZDZwQmhuZF94QQ?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 14:26:00 GMT",
+      "guid": "CBMijgFBVV95cUxNZnJXemRrSWMyMVZmRFhVSktXTExlMjdPY0h4R2k5cGxZcllSZDRKTlNTNTBEbG52QjlVSDlNWllGQTFLTE81SUFrR2dmVTZ6QTNPVzJEWTFNZHdhQXdJZm8tekFBa0ZzOWRSellqTXR0OFBLSndCaUhTcl9CaVBoVmU2ME5uWFZCVXRDTVVR0gGWAUFVX3lxTE96cUJTNGZJcTR6U1JLQzBWQ2p1eXJLSmpDTjNYMzVSVDhwd2xIcS16T2VRSzNFeU1tOFpfSDJ1S3NwRHZzTlY5UEdockVDdHlHV0VBOUdSdGdrc1ZONWtKWElqaXFhYmhlal80dVJGN2FncXNXdk5yX2JnMGJUTFoxcVE0aEhmYkZiay1jZDZwQmhuZF94QQ",
+      "source": "Haber7",
+      "id": "CBMijgFBVV95cUxNZnJXemRrSWMyMVZmRFhVSktXTExlMjdPY0h4R2k5cGxZcllSZDRKTlNTNTBEbG52QjlVSDlNWllGQTFLTE81SUFrR2dmVTZ6QTNPVzJEWTFNZHdhQXdJZm8tekFBa0ZzOWRSellqTXR0OFBLSndCaUhTcl9CaVBoVmU2ME5uWFZCVXRDTVVR0gGWAUFVX3lxTE96cUJTNGZJcTR6U1JLQzBWQ2p1eXJLSmpDTjNYMzVSVDhwd2xIcS16T2VRSzNFeU1tOFpfSDJ1S3NwRHZzTlY5UEdockVDdHlHV0VBOUdSdGdrc1ZONWtKWElqaXFhYmhlal80dVJGN2FncXNXdk5yX2JnMGJUTFoxcVE0aEhmYkZiay1jZDZwQmhuZF94QQ",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "KIZILTEPE İLÇEMİZİ ZİYARET ETTİK",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTFBkZEFYMHgxei1ZQ1BGUlhpaUZsLUdVSXkzX2pZWXpHUlFHVm1xNHktS2pWNjR6elJCanVMUWFIbUo1eU1veG1BWld0N2ZmUjhuOTNnbV9TWEotVFNPSERSWVlCSmlZdjRwcVVjcGJWSVgwNEJlTkZXeXlXVWFiQktLdw?oc=5",
+      "pubDate": "Fri, 10 Apr 2026 07:00:00 GMT",
+      "guid": "CBMigwFBVV95cUxNTFBkZEFYMHgxei1ZQ1BGUlhpaUZsLUdVSXkzX2pZWXpHUlFHVm1xNHktS2pWNjR6elJCanVMUWFIbUo1eU1veG1BWld0N2ZmUjhuOTNnbV9TWEotVFNPSERSWVlCSmlZdjRwcVVjcGJWSVgwNEJlTkZXeXlXVWFiQktLdw",
+      "source": "Mardin İl Milli Eğitim Müdürlüğü",
+      "id": "CBMigwFBVV95cUxNTFBkZEFYMHgxei1ZQ1BGUlhpaUZsLUdVSXkzX2pZWXpHUlFHVm1xNHktS2pWNjR6elJCanVMUWFIbUo1eU1veG1BWld0N2ZmUjhuOTNnbV9TWEotVFNPSERSWVlCSmlZdjRwcVVjcGJWSVgwNEJlTkZXeXlXVWFiQktLdw",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Kızıltepe Kaymakamlığı görevine Murat Acar atandı",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTU5BY3o5TDNfenVHRlpyYnRmaU9VSlpsWmNFR2R4TVpoa096ck9ER3hxbW9zUmJ3MHhJazVPeTd5UDl6b1lJQTBoZ1ZBbldFdTV5SlNGNm5VS3ZBMGJrR0xka3pvWFFhVEdWaXR2QlVvZ2RtYU9veTFCdmk3ekNHdE9OTGNYeW95NVNfcmRvVUpNcXM?oc=5",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "guid": "CBMikwFBVV95cUxPTU5BY3o5TDNfenVHRlpyYnRmaU9VSlpsWmNFR2R4TVpoa096ck9ER3hxbW9zUmJ3MHhJazVPeTd5UDl6b1lJQTBoZ1ZBbldFdTV5SlNGNm5VS3ZBMGJrR0xka3pvWFFhVEdWaXR2QlVvZ2RtYU9veTFCdmk3ekNHdE9OTGNYeW95NVNfcmRvVUpNcXM",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMikwFBVV95cUxPTU5BY3o5TDNfenVHRlpyYnRmaU9VSlpsWmNFR2R4TVpoa096ck9ER3hxbW9zUmJ3MHhJazVPeTd5UDl6b1lJQTBoZ1ZBbldFdTV5SlNGNm5VS3ZBMGJrR0xka3pvWFFhVEdWaXR2QlVvZ2RtYU9veTFCdmk3ekNHdE9OTGNYeW95NVNfcmRvVUpNcXM",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "Kızıltepe Kaymakamı Şahin ile 4 ilçe Kaymakamının görev yeri değişti!",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXJsZm9RM1hRUTB1VjQ3ZU9KR1RnNml6LThldGc3VlBORS1vNi0zUVRPOGRYMFZjTTF4RUNwTGdaTkkyRjRBMjdIdDZSVHBhM2xlVzFIV21jSzVjTkw0NHAzbGpPTHllR2J3YUZyNDVORUpoaFFTbnNKNlFJdzRJR2hHeUk3aDdYYm40eEMzMWhtOEJYXzBGak1yRHFtZWZCQ1JBUWdia1dGSXFj?oc=5",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "guid": "CBMirAFBVV95cUxPaXJsZm9RM1hRUTB1VjQ3ZU9KR1RnNml6LThldGc3VlBORS1vNi0zUVRPOGRYMFZjTTF4RUNwTGdaTkkyRjRBMjdIdDZSVHBhM2xlVzFIV21jSzVjTkw0NHAzbGpPTHllR2J3YUZyNDVORUpoaFFTbnNKNlFJdzRJR2hHeUk3aDdYYm40eEMzMWhtOEJYXzBGak1yRHFtZWZCQ1JBUWdia1dGSXFj",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMirAFBVV95cUxPaXJsZm9RM1hRUTB1VjQ3ZU9KR1RnNml6LThldGc3VlBORS1vNi0zUVRPOGRYMFZjTTF4RUNwTGdaTkkyRjRBMjdIdDZSVHBhM2xlVzFIV21jSzVjTkw0NHAzbGpPTHllR2J3YUZyNDVORUpoaFFTbnNKNlFJdzRJR2hHeUk3aDdYYm40eEMzMWhtOEJYXzBGak1yRHFtZWZCQ1JBUWdia1dGSXFj",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
+      "title": "İşçileri taşıyan midibüs refüje çıktı; 2 yaralı",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2R5ODI5TkV3SlZiTEtpc21Cb0syUU1XZVFBTHFvVFh5NkhiMlRTWWdnVk5jRXRsUUh1TXFoNW5NdkJFaGJvcTlqTU9hSUR0SWFoS1pia0dZMm5TU21tTzVYdl9BYUhVRVpwcF9hMnRJOVN1S21GV1hvS1k2UmRTNGllZXg1Um81dnRYdXdYMUp5U1pwNG5mTTNTU3RsYkxTV1hhcE9Bd3lRYWcxUmc?oc=5",
+      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "guid": "CBMirgFBVV95cUxPV2R5ODI5TkV3SlZiTEtpc21Cb0syUU1XZVFBTHFvVFh5NkhiMlRTWWdnVk5jRXRsUUh1TXFoNW5NdkJFaGJvcTlqTU9hSUR0SWFoS1pia0dZMm5TU21tTzVYdl9BYUhVRVpwcF9hMnRJOVN1S21GV1hvS1k2UmRTNGllZXg1Um81dnRYdXdYMUp5U1pwNG5mTTNTU3RsYkxTV1hhcE9Bd3lRYWcxUmc",
+      "source": "DHA | Demirören Haber Ajansı",
+      "id": "CBMirgFBVV95cUxPV2R5ODI5TkV3SlZiTEtpc21Cb0syUU1XZVFBTHFvVFh5NkhiMlRTWWdnVk5jRXRsUUh1TXFoNW5NdkJFaGJvcTlqTU9hSUR0SWFoS1pia0dZMm5TU21tTzVYdl9BYUhVRVpwcF9hMnRJOVN1S21GV1hvS1k2UmRTNGllZXg1Um81dnRYdXdYMUp5U1pwNG5mTTNTU3RsYkxTV1hhcE9Bd3lRYWcxUmc",
+      "crawledAt": "2026-12-14T18:21:03.096Z"
+    },
+    {
       "title": "Mardin Kızıltepe'de 5 ayda hafızlığını tamamlayan Hümeyra Kaya'ya umre ödülü verildi",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlJnZlo1MTR2eDE1TDFUN3hwYnZIX2pQNWkyRkpJcHFaMnMzRUN2MTJRTFQwSFFkRGExS1g0VE1nY1lJYVlzeE1mNUxVRTU3OE4wRWxtR21lbXVfbkRMN1NubE96al82RkJxbnBBWDBrUl82djBBTkxGeXFuSU8xZXVpdVMwTGJsUzlHbUVPQm55Z3pRc1FSUndrQTVTWjBqckdWa3pYY9IBmwFBVV95cUxOSHJYaFZYVGx4THFDZkJtaVc5aHhNUFZEYk9kd0VrY0pnbEZzbUgyZFp6cGlPdS1jWVNkaS1JV3lxNjZ4R2M0RXYtUHRLeUsydkUyZDM0U2lpR2cwdlFpUG0wcnJUOGFzLWcxajkwNGlvSXlNWmFjZkQ4WVZVR3FhaGtDTFRhU3JlTk5VZVRqRTVTS1dkWXpLM1hibw?oc=5",
       "pubDate": "Sun, 13 Dec 2026 11:07:45 GMT",
@@ -4400,105 +4499,6 @@
       "source": "Cumhuriyet",
       "id": "CBMixwFBVV95cUxPSTdmcFZTajNCZmNISUh0eGtHU3NLNWhZN09ybld4NnVtaDlseUpDS2JVa3pCTWd5WjY2N1pKQkJNeFFTeG9Kc2ZvS3Q2YzZ2MVJLRk1sMl9vN0cwVm1UdU4tMElKcjVQcWZnYU5Ub09fTEU2YkFaeHluYnFHNl9WQkFpc3FxVFBsbnM3RFJ1MmFkOEdaU2ZwdklfQmd6NVUyMXh5OS1XSmh5RVVuSHllWG5jR0h3dHVOd3R1dFQ0N1U4U29Gc2pF",
       "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Kızıltepe’de Cadde ve sokaklar göle döndü",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdFFST0RUVVRqZVBvY1A4Wk9NVkVKTG9sd3VFeThlbUdxU1l0bVdiVmhhbldJNE0teG5MXzdQN1hOSVRiV0h6RXZISE55Q3N3ZHllY2hmc2ZWZzhocFJ6eEsybjBpLVVGSzkwRDFhWlBseDRrekRUWEswVGZsUWg4NGVnTUVYV2PSAZcBQVVfeXFMT2hGLXAybDhEUHUycGRhdVRhdXdnZXJjSlgxLTFXVU9xWUpiSlRSOWVFbFgyRmE2Mkh2Q0otZ0dVY2I0eE16bFF0aHZIc0J4QXBUOXE3Mk9tTUVrZ3NnM19oaEdYQTZfSE9SYXNJVkVNY05PbFZ2dVUzMnVZQmV3U1ZzdGEyUW44R19Yc2d3MHVlc0NPc3RfWQ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 07:30:00 GMT",
-      "guid": "CBMihwFBVV95cUxQdFFST0RUVVRqZVBvY1A4Wk9NVkVKTG9sd3VFeThlbUdxU1l0bVdiVmhhbldJNE0teG5MXzdQN1hOSVRiV0h6RXZISE55Q3N3ZHllY2hmc2ZWZzhocFJ6eEsybjBpLVVGSzkwRDFhWlBseDRrekRUWEswVGZsUWg4NGVnTUVYV2PSAZcBQVVfeXFMT2hGLXAybDhEUHUycGRhdVRhdXdnZXJjSlgxLTFXVU9xWUpiSlRSOWVFbFgyRmE2Mkh2Q0otZ0dVY2I0eE16bFF0aHZIc0J4QXBUOXE3Mk9tTUVrZ3NnM19oaEdYQTZfSE9SYXNJVkVNY05PbFZ2dVUzMnVZQmV3U1ZzdGEyUW44R19Yc2d3MHVlc0NPc3RfWQ",
-      "source": "Tigris Haber",
-      "id": "CBMihwFBVV95cUxQdFFST0RUVVRqZVBvY1A4Wk9NVkVKTG9sd3VFeThlbUdxU1l0bVdiVmhhbldJNE0teG5MXzdQN1hOSVRiV0h6RXZISE55Q3N3ZHllY2hmc2ZWZzhocFJ6eEsybjBpLVVGSzkwRDFhWlBseDRrekRUWEswVGZsUWg4NGVnTUVYV2PSAZcBQVVfeXFMT2hGLXAybDhEUHUycGRhdVRhdXdnZXJjSlgxLTFXVU9xWUpiSlRSOWVFbFgyRmE2Mkh2Q0otZ0dVY2I0eE16bFF0aHZIc0J4QXBUOXE3Mk9tTUVrZ3NnM19oaEdYQTZfSE9SYXNJVkVNY05PbFZ2dVUzMnVZQmV3U1ZzdGEyUW44R19Yc2d3MHVlc0NPc3RfWQ",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Mardin Kızıltepe'de doğa sporcuları ve öğretmenler Öğretmenler Günü kampı yaptı",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1BPRXlqa09WTG54SlE1MEctTDRGZ2luWGhQbm5fdkZKWDh0VERsUGw4Ty14cnAwM3F1QzhDc0s5MGhkc3pIQWRtYlNtb0szU3JiaVJsSVBBMHBlOHJ3TWw4MldITVdtU2JFYlJvTG82U3AzYkR4eWxaWHJFSU02T3o5b0MyeHo2OHdMOUhzY202aFk2dEZZRmctTHRZbV9Y0gGcAUFVX3lxTE1McHJZWDIySENMdFBjSDFLd1JyMFktcHNsLVZOVTN3WGFqUHV4d3l0SHp0UWRYb0d5Tnd2NGFiblplMjdpUVZhQWtUeGVkeUtsc25wUThiVUVpRVhCNll6ODk0YmUxZFFMLU4ybGtwSG5Gbnc5dzUtLVR2b29YTGUzUi1PM1Jvb2EzLUtYZWtqeFY4TXNlcFJIRFpNdg?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 07:30:49 GMT",
-      "guid": "CBMioAFBVV95cUxQT1BPRXlqa09WTG54SlE1MEctTDRGZ2luWGhQbm5fdkZKWDh0VERsUGw4Ty14cnAwM3F1QzhDc0s5MGhkc3pIQWRtYlNtb0szU3JiaVJsSVBBMHBlOHJ3TWw4MldITVdtU2JFYlJvTG82U3AzYkR4eWxaWHJFSU02T3o5b0MyeHo2OHdMOUhzY202aFk2dEZZRmctTHRZbV9Y0gGcAUFVX3lxTE1McHJZWDIySENMdFBjSDFLd1JyMFktcHNsLVZOVTN3WGFqUHV4d3l0SHp0UWRYb0d5Tnd2NGFiblplMjdpUVZhQWtUeGVkeUtsc25wUThiVUVpRVhCNll6ODk0YmUxZFFMLU4ybGtwSG5Gbnc5dzUtLVR2b29YTGUzUi1PM1Jvb2EzLUtYZWtqeFY4TXNlcFJIRFpNdg",
-      "source": "Haberler",
-      "id": "CBMioAFBVV95cUxQT1BPRXlqa09WTG54SlE1MEctTDRGZ2luWGhQbm5fdkZKWDh0VERsUGw4Ty14cnAwM3F1QzhDc0s5MGhkc3pIQWRtYlNtb0szU3JiaVJsSVBBMHBlOHJ3TWw4MldITVdtU2JFYlJvTG82U3AzYkR4eWxaWHJFSU02T3o5b0MyeHo2OHdMOUhzY202aFk2dEZZRmctTHRZbV9Y0gGcAUFVX3lxTE1McHJZWDIySENMdFBjSDFLd1JyMFktcHNsLVZOVTN3WGFqUHV4d3l0SHp0UWRYb0d5Tnd2NGFiblplMjdpUVZhQWtUeGVkeUtsc25wUThiVUVpRVhCNll6ODk0YmUxZFFMLU4ybGtwSG5Gbnc5dzUtLVR2b29YTGUzUi1PM1Jvb2EzLUtYZWtqeFY4TXNlcFJIRFpNdg",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Mardin Kızıltepe'de öğretmenler ve doğa sporcuları Öğretmenler Günü kampında buluştu",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM3lOc2pzMmhvUG5FTmtWemRtV2IwWlNTUHhfa0tCcWdYXzl0eWxEWHloLXBYa2hPSTF1a0cxUFRZb19tZWNQei1wcjlqM3piQVJXbkstMEtKVXFRR2NDWWVKWHNRX0ZLZV9SVWkyOVZPNUpRU21Ycko0XzB1TzVGcVl0MG5MeGhaZFRteHhFN2NRN2R0YnczMGI4NV9fRW13?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 07:31:49 GMT",
-      "guid": "CBMioAFBVV95cUxPM3lOc2pzMmhvUG5FTmtWemRtV2IwWlNTUHhfa0tCcWdYXzl0eWxEWHloLXBYa2hPSTF1a0cxUFRZb19tZWNQei1wcjlqM3piQVJXbkstMEtKVXFRR2NDWWVKWHNRX0ZLZV9SVWkyOVZPNUpRU21Ycko0XzB1TzVGcVl0MG5MeGhaZFRteHhFN2NRN2R0YnczMGI4NV9fRW13",
-      "source": "Son Dakika",
-      "id": "CBMioAFBVV95cUxPM3lOc2pzMmhvUG5FTmtWemRtV2IwWlNTUHhfa0tCcWdYXzl0eWxEWHloLXBYa2hPSTF1a0cxUFRZb19tZWNQei1wcjlqM3piQVJXbkstMEtKVXFRR2NDWWVKWHNRX0ZLZV9SVWkyOVZPNUpRU21Ycko0XzB1TzVGcVl0MG5MeGhaZFRteHhFN2NRN2R0YnczMGI4NV9fRW13",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Kızıltepe'de yağış sonrası Urfa Caddesi'ni su bastı, vatandaşlar tepki gösterdi",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUo0TVdiUVNLdVF3QVg2bWxlZ2taTW5oaHoydWlid3RNSGRzbGh1V3Q2emZsYkkxa1QwY252YUFWVkhWdm1Sb2Q0SGJjT3Z6TkE4TUR5Rk9VaWk0bTh5RTNGYTNxRGhzWWlxZTZNS1RDcENnVlBNX29IY1lIWl9yR29BT0JPVkhvYl9PSkdra2oxR2oxamxPeNIBlgFBVV95cUxPNG1QY1o0WUtUZEhnVW9POTRKRlRyekJ6NU53QWZPUHZEQ0J4XzFOcFp4RlZ4aHd6VHhBbDJ0dnZiMlc5bXg2TkI3aXVUNmdUNFFsRTRmOC1jTl9ROTZoX1M5TUhMcXNiY3ZPTmJ3TmY1T1hEamViNElXeXBlZm5BU3V1QmdUSWltXzFUWmhkM0oyTldDX0E?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 06:14:25 GMT",
-      "guid": "CBMimAFBVV95cUxQUUo0TVdiUVNLdVF3QVg2bWxlZ2taTW5oaHoydWlid3RNSGRzbGh1V3Q2emZsYkkxa1QwY252YUFWVkhWdm1Sb2Q0SGJjT3Z6TkE4TUR5Rk9VaWk0bTh5RTNGYTNxRGhzWWlxZTZNS1RDcENnVlBNX29IY1lIWl9yR29BT0JPVkhvYl9PSkdra2oxR2oxamxPeNIBlgFBVV95cUxPNG1QY1o0WUtUZEhnVW9POTRKRlRyekJ6NU53QWZPUHZEQ0J4XzFOcFp4RlZ4aHd6VHhBbDJ0dnZiMlc5bXg2TkI3aXVUNmdUNFFsRTRmOC1jTl9ROTZoX1M5TUhMcXNiY3ZPTmJ3TmY1T1hEamViNElXeXBlZm5BU3V1QmdUSWltXzFUWmhkM0oyTldDX0E",
-      "source": "Haberler",
-      "id": "CBMimAFBVV95cUxQUUo0TVdiUVNLdVF3QVg2bWxlZ2taTW5oaHoydWlid3RNSGRzbGh1V3Q2emZsYkkxa1QwY252YUFWVkhWdm1Sb2Q0SGJjT3Z6TkE4TUR5Rk9VaWk0bTh5RTNGYTNxRGhzWWlxZTZNS1RDcENnVlBNX29IY1lIWl9yR29BT0JPVkhvYl9PSkdra2oxR2oxamxPeNIBlgFBVV95cUxPNG1QY1o0WUtUZEhnVW9POTRKRlRyekJ6NU53QWZPUHZEQ0J4XzFOcFp4RlZ4aHd6VHhBbDJ0dnZiMlc5bXg2TkI3aXVUNmdUNFFsRTRmOC1jTl9ROTZoX1M5TUhMcXNiY3ZPTmJ3TmY1T1hEamViNElXeXBlZm5BU3V1QmdUSWltXzFUWmhkM0oyTldDX0E",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Mardin Kızıltepe'de yağış sonrası yolları su bastı, vatandaşlar mağdur oldu",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa1dIZy00Y0tvM3RhVjlPN3ZsWU9JSDI0dEVCSXdhOW1CaWZieklXS3VFZUIxUmt3bzNhcEoyVENqZ2RUMGtyV2laWkJPcmctR2psdHJyczdHd29RMkRucmZKMHVUbjBxZ25BUE9BYTJ6VG16aFA2S3g2RVRsMTFjU0RwamduSmxhZG5jZ1I3aVo2N2xTQkRwNmsyRTAzMkXSAZwBQVVfeXFMUFU5Z2RUanhidzBoNjNiMU8yZjdFeTJ3NG9XQWRpMWRob2VKeGYyT1ZaRXpRRzZBVGtBY3otUnEySVdVN215RTM0cER4Y0g4U2w1Y1lWLUI2ZEp1WUhUQW05OTNTNmIyLXNlSm14alFQUkE1U1dhMkVZNFE4emxleEFRSExnbEdUcWtPbkZfWEpjMDZVNVI0WHhack1h?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 06:17:42 GMT",
-      "guid": "CBMinwFBVV95cUxPa1dIZy00Y0tvM3RhVjlPN3ZsWU9JSDI0dEVCSXdhOW1CaWZieklXS3VFZUIxUmt3bzNhcEoyVENqZ2RUMGtyV2laWkJPcmctR2psdHJyczdHd29RMkRucmZKMHVUbjBxZ25BUE9BYTJ6VG16aFA2S3g2RVRsMTFjU0RwamduSmxhZG5jZ1I3aVo2N2xTQkRwNmsyRTAzMkXSAZwBQVVfeXFMUFU5Z2RUanhidzBoNjNiMU8yZjdFeTJ3NG9XQWRpMWRob2VKeGYyT1ZaRXpRRzZBVGtBY3otUnEySVdVN215RTM0cER4Y0g4U2w1Y1lWLUI2ZEp1WUhUQW05OTNTNmIyLXNlSm14alFQUkE1U1dhMkVZNFE4emxleEFRSExnbEdUcWtPbkZfWEpjMDZVNVI0WHhack1h",
-      "source": "Son Dakika",
-      "id": "CBMinwFBVV95cUxPa1dIZy00Y0tvM3RhVjlPN3ZsWU9JSDI0dEVCSXdhOW1CaWZieklXS3VFZUIxUmt3bzNhcEoyVENqZ2RUMGtyV2laWkJPcmctR2psdHJyczdHd29RMkRucmZKMHVUbjBxZ25BUE9BYTJ6VG16aFA2S3g2RVRsMTFjU0RwamduSmxhZG5jZ1I3aVo2N2xTQkRwNmsyRTAzMkXSAZwBQVVfeXFMUFU5Z2RUanhidzBoNjNiMU8yZjdFeTJ3NG9XQWRpMWRob2VKeGYyT1ZaRXpRRzZBVGtBY3otUnEySVdVN215RTM0cER4Y0g4U2w1Y1lWLUI2ZEp1WUhUQW05OTNTNmIyLXNlSm14alFQUkE1U1dhMkVZNFE4emxleEFRSExnbEdUcWtPbkZfWEpjMDZVNVI0WHhack1h",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Mardin’de doğa sporcularından ‘Öğretmenler Günü’ kampı",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVozTUdkcEFPaUxZQjM2MEtscnlmY3Zmd2o4Z29EcVdvLW9vWmtwN2xsRzBUSE1Gd3hyeFV0a3hjYld6aHBxTFBXZ2ZXMXpGa0tBbkd1WVZSdUNFQjFYOFVpNlpZb3JWeDZsV29oSEJXdmR0V2Z2VDNBZjFVOHZvQWlJSkRpSkpYZEhJMVE5anB6SFFYNS1LUzZGcDVVR0xKNlE2Y01ZZ3N4RGRpNGd2M2lCTQ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 06:58:12 GMT",
-      "guid": "CBMiswFBVV95cUxQVVozTUdkcEFPaUxZQjM2MEtscnlmY3Zmd2o4Z29EcVdvLW9vWmtwN2xsRzBUSE1Gd3hyeFV0a3hjYld6aHBxTFBXZ2ZXMXpGa0tBbkd1WVZSdUNFQjFYOFVpNlpZb3JWeDZsV29oSEJXdmR0V2Z2VDNBZjFVOHZvQWlJSkRpSkpYZEhJMVE5anB6SFFYNS1LUzZGcDVVR0xKNlE2Y01ZZ3N4RGRpNGd2M2lCTQ",
-      "source": "Milliyet",
-      "id": "CBMiswFBVV95cUxQVVozTUdkcEFPaUxZQjM2MEtscnlmY3Zmd2o4Z29EcVdvLW9vWmtwN2xsRzBUSE1Gd3hyeFV0a3hjYld6aHBxTFBXZ2ZXMXpGa0tBbkd1WVZSdUNFQjFYOFVpNlpZb3JWeDZsV29oSEJXdmR0V2Z2VDNBZjFVOHZvQWlJSkRpSkpYZEhJMVE5anB6SFFYNS1LUzZGcDVVR0xKNlE2Y01ZZ3N4RGRpNGd2M2lCTQ",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Bakan Avcı, Kızıltepe Aile Destek Merkezi´ni Ziyaret Etti",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWHpvV1RRSEZaNk9kTHVPQjlTMy1aaTFyNzNURE9XbHNTTnQyRVdzWXBuSl9OTVhTb29FWHREYUFHWWlaNHo3LTl4aFZ1SnV5VVJnZnNKR2p2WnVuMTFKVmxGRlFUR0RtY2R0WjNjZk5GVm8zLVdxZTk1OHNucllBNllQQ3ZjX3FjVS1XRVVDR2pHZFlJWm00?oc=5",
-      "pubDate": "Sat, 20 Dec 2025 20:40:46 GMT",
-      "guid": "CBMilwFBVV95cUxNWHpvV1RRSEZaNk9kTHVPQjlTMy1aaTFyNzNURE9XbHNTTnQyRVdzWXBuSl9OTVhTb29FWHREYUFHWWlaNHo3LTl4aFZ1SnV5VVJnZnNKR2p2WnVuMTFKVmxGRlFUR0RtY2R0WjNjZk5GVm8zLVdxZTk1OHNucllBNllQQ3ZjX3FjVS1XRVVDR2pHZFlJWm00",
-      "source": "MEB",
-      "id": "CBMilwFBVV95cUxNWHpvV1RRSEZaNk9kTHVPQjlTMy1aaTFyNzNURE9XbHNTTnQyRVdzWXBuSl9OTVhTb29FWHREYUFHWWlaNHo3LTl4aFZ1SnV5VVJnZnNKR2p2WnVuMTFKVmxGRlFUR0RtY2R0WjNjZk5GVm8zLVdxZTk1OHNucllBNllQQ3ZjX3FjVS1XRVVDR2pHZFlJWm00",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Kızıltepe'de Kış Tedbirleri Toplantısı Yapıldı: Önlemler Masada",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYy1pUFM2cndZWU5LN2RVd2JGeTlOd2c2eTNQZUNUTHd5N2dybGFoQVI1b1dkb1NudUJnOElkVFNvRW1OYVFpV2NjMUxjMDlfT0luT0NPaUpnakw0RFFUOFpVS0tTYUV6Q3hYWkJGV1JhUHQ0N29RNVZ0Wkp1UUdkbnJ3TENzeG9KOG1aVDVZZ1FQTUxsZEFaQjdEOGJaNFJmMUZqTHV30gGrAUFVX3lxTFBqTHFwd25xWUd1bV9VX1dKUlgtT3dyMFhnQUFqQWRKUURPZ0FqQWdBckdGb01pX0NxU1JvTTlRRTF0dU5vdzJ5ejNJY1hvZEozZmxCZ1NTUkJyazk1SzY2LTA0T1lJZ1d5NExMX0J0LXA3X2VsZjhja3VMbmtrUVdic1MxdDdRenp4ZENMQzZGWkVyTGtDSWtLSl9CSDF1aC1YUWVqSWVrRS0zZw?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 11:00:00 GMT",
-      "guid": "CBMipgFBVV95cUxPYy1pUFM2cndZWU5LN2RVd2JGeTlOd2c2eTNQZUNUTHd5N2dybGFoQVI1b1dkb1NudUJnOElkVFNvRW1OYVFpV2NjMUxjMDlfT0luT0NPaUpnakw0RFFUOFpVS0tTYUV6Q3hYWkJGV1JhUHQ0N29RNVZ0Wkp1UUdkbnJ3TENzeG9KOG1aVDVZZ1FQTUxsZEFaQjdEOGJaNFJmMUZqTHV30gGrAUFVX3lxTFBqTHFwd25xWUd1bV9VX1dKUlgtT3dyMFhnQUFqQWRKUURPZ0FqQWdBckdGb01pX0NxU1JvTTlRRTF0dU5vdzJ5ejNJY1hvZEozZmxCZ1NTUkJyazk1SzY2LTA0T1lJZ1d5NExMX0J0LXA3X2VsZjhja3VMbmtrUVdic1MxdDdRenp4ZENMQzZGWkVyTGtDSWtLSl9CSDF1aC1YUWVqSWVrRS0zZw",
-      "source": "Mardin Haber Gazetesi",
-      "id": "CBMipgFBVV95cUxPYy1pUFM2cndZWU5LN2RVd2JGeTlOd2c2eTNQZUNUTHd5N2dybGFoQVI1b1dkb1NudUJnOElkVFNvRW1OYVFpV2NjMUxjMDlfT0luT0NPaUpnakw0RFFUOFpVS0tTYUV6Q3hYWkJGV1JhUHQ0N29RNVZ0Wkp1UUdkbnJ3TENzeG9KOG1aVDVZZ1FQTUxsZEFaQjdEOGJaNFJmMUZqTHV30gGrAUFVX3lxTFBqTHFwd25xWUd1bV9VX1dKUlgtT3dyMFhnQUFqQWRKUURPZ0FqQWdBckdGb01pX0NxU1JvTTlRRTF0dU5vdzJ5ejNJY1hvZEozZmxCZ1NTUkJyazk1SzY2LTA0T1lJZ1d5NExMX0J0LXA3X2VsZjhja3VMbmtrUVdic1MxdDdRenp4ZENMQzZGWkVyTGtDSWtLSl9CSDF1aC1YUWVqSWVrRS0zZw",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Mardin Kızıltepe'de yağmur sonrası yolları su bastı",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjBLY0JaZEk2MGRNQkU2XzlOQzNDVXB0SUxHektVWVpKVVU4Y1VaNDdpNm5nRV9pTWg0NGM1bUU0UDFJVGR0S00zZ1dDWG1XVWZBTzk0Q0M4OWc5VFhsbmpXR29iZTVjeW5kMWFvakk3X0czVm1ybU8wS1JjRmF5RVU0bFBDWFdCckl4X01icFJ3Vmh3bUwzdndYUQ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 06:56:51 GMT",
-      "guid": "CBMimwFBVV95cUxPWjBLY0JaZEk2MGRNQkU2XzlOQzNDVXB0SUxHektVWVpKVVU4Y1VaNDdpNm5nRV9pTWg0NGM1bUU0UDFJVGR0S00zZ1dDWG1XVWZBTzk0Q0M4OWc5VFhsbmpXR29iZTVjeW5kMWFvakk3X0czVm1ybU8wS1JjRmF5RVU0bFBDWFdCckl4X01icFJ3Vmh3bUwzdndYUQ",
-      "source": "Yeniçağ Gazetesi",
-      "id": "CBMimwFBVV95cUxPWjBLY0JaZEk2MGRNQkU2XzlOQzNDVXB0SUxHektVWVpKVVU4Y1VaNDdpNm5nRV9pTWg0NGM1bUU0UDFJVGR0S00zZ1dDWG1XVWZBTzk0Q0M4OWc5VFhsbmpXR29iZTVjeW5kMWFvakk3X0czVm1ybU8wS1JjRmF5RVU0bFBDWFdCckl4X01icFJ3Vmh3bUwzdndYUQ",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Midyat Belediye Spor Zirvede! Üçte Üç Yaparak Liderlik Koltuğuna Oturdu",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0FKNDY5a2VZNmhYUDZLS2hidUpiYjBac0NVNHBzV25CRVl1NWVLTHpCR1hYWk5zczRibFo1azFHY0NoUnQwenN4NlRtSXRScTVxNHBSTUhBN0FrNG9nX21YS0JFTVR0eHdNZmFYM29QN0hwdnJibjNPUTl5aEtaNHB5YVN3UjJGOEpKYTBkQlBUc1B4U3BTaGFyNW94ejlh?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 07:48:00 GMT",
-      "guid": "CBMioAFBVV95cUxPc0FKNDY5a2VZNmhYUDZLS2hidUpiYjBac0NVNHBzV25CRVl1NWVLTHpCR1hYWk5zczRibFo1azFHY0NoUnQwenN4NlRtSXRScTVxNHBSTUhBN0FrNG9nX21YS0JFTVR0eHdNZmFYM29QN0hwdnJibjNPUTl5aEtaNHB5YVN3UjJGOEpKYTBkQlBUc1B4U3BTaGFyNW94ejlh",
-      "source": "Midyat Gündem",
-      "id": "CBMioAFBVV95cUxPc0FKNDY5a2VZNmhYUDZLS2hidUpiYjBac0NVNHBzV25CRVl1NWVLTHpCR1hYWk5zczRibFo1azFHY0NoUnQwenN4NlRtSXRScTVxNHBSTUhBN0FrNG9nX21YS0JFTVR0eHdNZmFYM29QN0hwdnJibjNPUTl5aEtaNHB5YVN3UjJGOEpKYTBkQlBUc1B4U3BTaGFyNW94ejlh",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
-    },
-    {
-      "title": "Engeline rağmen eğitim aşkıyla okulunu sanatla buluşturuyor",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXNBVHhWRXlmekczUXFhY3VUSFRMYm13bFlKX29wRVRYbHFjZGpCWTYwRVBONXMtbTZIeVI1aFMyQ2V2X2NjQzJWN0F2ckNHNmdYRnZsaHhLaUxRTE05M3JoeHVJOHB2WWNUQ0hZbDgyOWhCM3FPS2VEUUVuN1ZaZXl1d21wTW1jbXBaMlV5Q2IyT2lFZnNkQ0tfQ2NvMmk1R3QtRTl6dl9Ddw?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 13:35:00 GMT",
-      "guid": "CBMiqgFBVV95cUxOdXNBVHhWRXlmekczUXFhY3VUSFRMYm13bFlKX29wRVRYbHFjZGpCWTYwRVBONXMtbTZIeVI1aFMyQ2V2X2NjQzJWN0F2ckNHNmdYRnZsaHhLaUxRTE05M3JoeHVJOHB2WWNUQ0hZbDgyOWhCM3FPS2VEUUVuN1ZaZXl1d21wTW1jbXBaMlV5Q2IyT2lFZnNkQ0tfQ2NvMmk1R3QtRTl6dl9Ddw",
-      "source": "Kenthaber27",
-      "id": "CBMiqgFBVV95cUxOdXNBVHhWRXlmekczUXFhY3VUSFRMYm13bFlKX29wRVRYbHFjZGpCWTYwRVBONXMtbTZIeVI1aFMyQ2V2X2NjQzJWN0F2ckNHNmdYRnZsaHhLaUxRTE05M3JoeHVJOHB2WWNUQ0hZbDgyOWhCM3FPS2VEUUVuN1ZaZXl1d21wTW1jbXBaMlV5Q2IyT2lFZnNkQ0tfQ2NvMmk1R3QtRTl6dl9Ddw",
-      "crawledAt": "2026-11-23T13:56:27.728Z"
     }
   ],
   "settings": {
@@ -4509,10 +4509,130 @@
     "enableTelegram": false,
     "discordWebhook": "",
     "enableDiscord": false,
-    "lastMorningReportDate": "2026-12-13",
-    "lastPharmaciesDate": "2026-12-09"
+    "lastMorningReportDate": "2026-12-14",
+    "lastPharmaciesDate": "2026-12-14"
   },
   "logs": [
+    {
+      "id": "bp2eyf9j6",
+      "timestamp": "2026-12-14T18:21:11.467Z",
+      "message": "Nöbetçi eczaneler raporu başarıyla gönderildi.",
+      "type": "info"
+    },
+    {
+      "id": "u36zvl6jr",
+      "timestamp": "2026-12-14T18:21:11.157Z",
+      "message": "Günlük nöbetçi eczaneler raporu (Kızıltepe Nöbetçi Eczaneleri) gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "v27n5oqgv",
+      "timestamp": "2026-12-14T18:21:11.152Z",
+      "message": "Günlük sabah raporu başarıyla gönderildi.",
+      "type": "info"
+    },
+    {
+      "id": "qgrlwt5k5",
+      "timestamp": "2026-12-14T18:21:10.846Z",
+      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "ayq9vhrsu",
+      "timestamp": "2026-12-14T18:21:10.340Z",
+      "message": "Telegram bildirimi gönderildi: \"Vefat: Abdülkadir Kaygısız...\"",
+      "type": "info"
+    },
+    {
+      "id": "xhn4x9k6a",
+      "timestamp": "2026-12-14T18:21:09.603Z",
+      "message": "Telegram bildirimi gönderildi: \"Vefat: Şemsa Çeçen...\"",
+      "type": "info"
+    },
+    {
+      "id": "sracoeuy7",
+      "timestamp": "2026-12-14T18:21:08.950Z",
+      "message": "Telegram bildirimi gönderildi: \"Mardin 1969 Spor, Sarıyer Maçı Hazırlıkl...\"",
+      "type": "info"
+    },
+    {
+      "id": "4m1zxvv96",
+      "timestamp": "2026-12-14T18:21:08.191Z",
+      "message": "Telegram bildirimi gönderildi: \"Kızıltepe’de bütçe protestosu: Çiftçiler...\"",
+      "type": "info"
+    },
+    {
+      "id": "7dr7rwlv2",
+      "timestamp": "2026-12-14T18:21:07.465Z",
+      "message": "Telegram bildirimi gönderildi: \"Mardin'de 5 ayda hafız olan öğrenci umre...\"",
+      "type": "info"
+    },
+    {
+      "id": "0lyff916i",
+      "timestamp": "2026-12-14T18:21:06.823Z",
+      "message": "Telegram bildirimi gönderildi: \"SON DAKİKA: Mardin Kızıltepe'de cinayet....\"",
+      "type": "info"
+    },
+    {
+      "id": "qwq31nqlq",
+      "timestamp": "2026-12-14T18:21:06.181Z",
+      "message": "Telegram bildirimi gönderildi: \"Mardin’de aynı tarla 5’inci kez kundakla...\"",
+      "type": "info"
+    },
+    {
+      "id": "4b4zzmtyw",
+      "timestamp": "2026-12-14T18:21:05.478Z",
+      "message": "Telegram bildirimi gönderildi: \"KIZILTEPE İLÇEMİZİ ZİYARET ETTİK...\"",
+      "type": "info"
+    },
+    {
+      "id": "jhuenonpd",
+      "timestamp": "2026-12-14T18:21:04.804Z",
+      "message": "Telegram bildirimi gönderildi: \"Kızıltepe Kaymakamlığı görevine Murat Ac...\"",
+      "type": "info"
+    },
+    {
+      "id": "jpy20lhsn",
+      "timestamp": "2026-12-14T18:21:04.168Z",
+      "message": "Telegram bildirimi gönderildi: \"Kızıltepe Kaymakamı Şahin ile 4 ilçe Kay...\"",
+      "type": "info"
+    },
+    {
+      "id": "rnzosprcg",
+      "timestamp": "2026-12-14T18:21:03.527Z",
+      "message": "Telegram bildirimi gönderildi: \"İşçileri taşıyan midibüs refüje çıktı; 2...\"",
+      "type": "info"
+    },
+    {
+      "id": "4hywd9w9l",
+      "timestamp": "2026-12-14T18:21:03.108Z",
+      "message": "11 adet yeni haber için bildirimler gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "hy1gh39cy",
+      "timestamp": "2026-12-14T18:21:03.103Z",
+      "message": "Veritabanına 11 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "fxqfwo1rt",
+      "timestamp": "2026-12-14T18:21:03.085Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "qvp8ez5qx",
+      "timestamp": "2026-12-14T18:21:02.307Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "mebqz50qe",
+      "timestamp": "2026-12-14T18:21:02.298Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "llvi5vupk",
       "timestamp": "2026-12-14T02:35:02.689Z",
@@ -5291,126 +5411,6 @@
       "id": "clnbekr4d",
       "timestamp": "2026-12-11T00:29:27.786Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de 33 yaşındaki kişi ev...\"",
-      "type": "info"
-    },
-    {
-      "id": "ayttbbdyv",
-      "timestamp": "2026-12-11T00:29:27.156Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de Yusuf Osman iddiaya ...\"",
-      "type": "info"
-    },
-    {
-      "id": "ffgo81ej8",
-      "timestamp": "2026-12-11T00:29:26.531Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de evinde elleri bağlı, tavana as...\"",
-      "type": "info"
-    },
-    {
-      "id": "sdaze1p29",
-      "timestamp": "2026-12-11T00:29:25.902Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de korkunç ölüm: Evinde elleri ba...\"",
-      "type": "info"
-    },
-    {
-      "id": "sm1ww4e7w",
-      "timestamp": "2026-12-11T00:29:25.273Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin’in Kızıltepe ilçesinde bir kişi e...\"",
-      "type": "info"
-    },
-    {
-      "id": "lwr0pv7lq",
-      "timestamp": "2026-12-11T00:29:24.645Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin’de 5 ayda hafız olan Hümeyra, umr...\"",
-      "type": "info"
-    },
-    {
-      "id": "hc65wdv6k",
-      "timestamp": "2026-12-11T00:29:24.011Z",
-      "message": "Telegram bildirimi gönderildi: \"Vefat: Mustafa Demirkesen...\"",
-      "type": "info"
-    },
-    {
-      "id": "0qeaw4tcm",
-      "timestamp": "2026-12-11T00:29:23.382Z",
-      "message": "Telegram bildirimi gönderildi: \"İl ASKOM Toplantısı Gerçekleştirildi...\"",
-      "type": "info"
-    },
-    {
-      "id": "uj0o5mpd3",
-      "timestamp": "2026-12-11T00:29:22.758Z",
-      "message": "Telegram bildirimi gönderildi: \"Unat: Adalet herkes için değilse, hiç ki...\"",
-      "type": "info"
-    },
-    {
-      "id": "bya75x2hn",
-      "timestamp": "2026-12-11T00:29:22.130Z",
-      "message": "Telegram bildirimi gönderildi: \"Müftü Türkmen’den Regaip Kandili ve Üç A...\"",
-      "type": "info"
-    },
-    {
-      "id": "zvskb0qmv",
-      "timestamp": "2026-12-11T00:29:21.497Z",
-      "message": "Telegram bildirimi gönderildi: \"Derik’te Zeytin Ağaçları Drone ile İlaçl...\"",
-      "type": "info"
-    },
-    {
-      "id": "mwfx2r7ul",
-      "timestamp": "2026-12-11T00:29:20.866Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Diş Hekimleri Odasından İl Sağlık...\"",
-      "type": "info"
-    },
-    {
-      "id": "3w23uztxo",
-      "timestamp": "2026-12-11T00:29:20.236Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin 1969 Spor, BEIN Sports’ta Tanıtıl...\"",
-      "type": "info"
-    },
-    {
-      "id": "fc0y9732r",
-      "timestamp": "2026-12-11T00:29:19.600Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de şüpheli ölüm: 33 yaşındaki kiş...\"",
-      "type": "info"
-    },
-    {
-      "id": "uzxd04s2i",
-      "timestamp": "2026-12-11T00:29:18.968Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de tarihi Ulu Camide Regaip Kandi...\"",
-      "type": "info"
-    },
-    {
-      "id": "13tt6o2w1",
-      "timestamp": "2026-12-11T00:29:18.328Z",
-      "message": "Telegram bildirimi gönderildi: \"Usta: Otelimiz kapısı Fenerbahçe ve Amed...\"",
-      "type": "info"
-    },
-    {
-      "id": "s2pzioiph",
-      "timestamp": "2026-12-11T00:29:17.589Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de iki otomobil çarpıştı: 4 yaral...\"",
-      "type": "info"
-    },
-    {
-      "id": "34eaf71ca",
-      "timestamp": "2026-12-11T00:29:16.957Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de bir kişi evinde ölü bulundu...\"",
-      "type": "info"
-    },
-    {
-      "id": "9xwf8r906",
-      "timestamp": "2026-12-11T00:29:16.325Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe’de bıçaklı kavga: 1’i ç...\"",
-      "type": "info"
-    },
-    {
-      "id": "yez945nyg",
-      "timestamp": "2026-12-11T00:29:15.956Z",
-      "message": "28 adet yeni haber için bildirimler gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "r4d4vxodl",
-      "timestamp": "2026-12-11T00:29:15.950Z",
-      "message": "Veritabanına 28 adet yeni haber eklendi.",
       "type": "info"
     }
   ]
