@@ -4514,6 +4514,30 @@
   },
   "logs": [
     {
+      "id": "va4fvh9ax",
+      "timestamp": "2026-12-18T01:53:50.393Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "0gfcfuhth",
+      "timestamp": "2026-12-18T01:53:50.382Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 101 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "6fnbz9lix",
+      "timestamp": "2026-12-18T01:53:49.757Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "1l6in00hd",
+      "timestamp": "2026-12-18T01:53:49.746Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "9jw7qdvz6",
       "timestamp": "2026-12-17T22:38:19.926Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de öğrencilere Kirpi ve...\"",
@@ -5387,30 +5411,6 @@
       "id": "40lbzl9rf",
       "timestamp": "2026-12-16T07:04:44.375Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin'de silahlı, taşlı ve sopalı kavga...\"",
-      "type": "info"
-    },
-    {
-      "id": "j74z7aj2e",
-      "timestamp": "2026-12-16T07:04:43.708Z",
-      "message": "Telegram bildirimi gönderildi: \"Kızıltepe'de otomobil motosikletle çarpı...\"",
-      "type": "info"
-    },
-    {
-      "id": "quudfoq8x",
-      "timestamp": "2026-12-16T07:04:43.056Z",
-      "message": "Telegram bildirimi gönderildi: \"İhale Dergisi | İhale Haberleri | İhale ...\"",
-      "type": "info"
-    },
-    {
-      "id": "jw58n5bbm",
-      "timestamp": "2026-12-16T07:04:42.410Z",
-      "message": "Telegram bildirimi gönderildi: \"Kızıltepe’de Nevruz kutlaması...\"",
-      "type": "info"
-    },
-    {
-      "id": "xkz3r83rn",
-      "timestamp": "2026-12-16T07:04:41.755Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de parkta işlenen cinayetle ilgil...\"",
       "type": "info"
     }
   ]
