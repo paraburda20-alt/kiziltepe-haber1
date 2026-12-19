@@ -4514,6 +4514,30 @@
   },
   "logs": [
     {
+      "id": "qc4050uby",
+      "timestamp": "2026-12-19T23:41:09.832Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "xcqkveivh",
+      "timestamp": "2026-12-19T23:41:09.821Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "41faj9mrv",
+      "timestamp": "2026-12-19T23:41:09.333Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "eveezz53x",
+      "timestamp": "2026-12-19T23:41:09.323Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "okiibhkza",
       "timestamp": "2026-12-19T20:48:11.858Z",
       "message": "Telegram bildirimi gönderildi: \"Nusaybin TSO’nın Ankara Temasları sürüyo...\"",
@@ -5387,30 +5411,6 @@
       "id": "1ikkbowfq",
       "timestamp": "2026-12-17T06:22:41.236Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de çıkan ev yangını itf...\"",
-      "type": "info"
-    },
-    {
-      "id": "vg60atzc6",
-      "timestamp": "2026-12-17T06:22:40.609Z",
-      "message": "Telegram bildirimi gönderildi: \"Kızıltepe'de engelli müdür Taşkın, Mezop...\"",
-      "type": "info"
-    },
-    {
-      "id": "44lfawwir",
-      "timestamp": "2026-12-17T06:22:39.967Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de otomobil park halind...\"",
-      "type": "info"
-    },
-    {
-      "id": "52oa785rf",
-      "timestamp": "2026-12-17T06:22:39.336Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de kamyonet, otomobil v...\"",
-      "type": "info"
-    },
-    {
-      "id": "9u9a1qgeq",
-      "timestamp": "2026-12-17T06:22:38.665Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de adliye önünde husumet kavgası:...\"",
       "type": "info"
     }
   ]
