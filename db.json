@@ -4514,6 +4514,30 @@
   },
   "logs": [
     {
+      "id": "s73m1jx7i",
+      "timestamp": "2026-12-20T23:00:05.057Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "7t0tzdmqt",
+      "timestamp": "2026-12-20T23:00:05.041Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "sjg8vhqgc",
+      "timestamp": "2026-12-20T23:00:04.152Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "z26kfzg2l",
+      "timestamp": "2026-12-20T23:00:04.139Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "jkem32sb2",
       "timestamp": "2026-12-20T19:31:17.592Z",
       "message": "Nöbetçi eczaneler raporu başarıyla gönderildi.",
@@ -5387,30 +5411,6 @@
       "id": "d4t3m4vdu",
       "timestamp": "2026-12-17T18:47:29.266Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de yaşlı adama motosikl...\"",
-      "type": "info"
-    },
-    {
-      "id": "nkh3l8jr1",
-      "timestamp": "2026-12-17T18:47:28.685Z",
-      "message": "18 adet yeni haber için bildirimler gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "ivfxvd7o7",
-      "timestamp": "2026-12-17T18:47:28.681Z",
-      "message": "Veritabanına 18 adet yeni haber eklendi.",
-      "type": "info"
-    },
-    {
-      "id": "m95qt4htn",
-      "timestamp": "2026-12-17T18:47:28.669Z",
-      "message": "Tarama tamamlandı. Google News üzerinde 101 adet haber başlığı bulundu.",
-      "type": "info"
-    },
-    {
-      "id": "kypea5tew",
-      "timestamp": "2026-12-17T18:47:28.070Z",
-      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
       "type": "info"
     }
   ]
