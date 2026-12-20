@@ -4514,6 +4514,30 @@
   },
   "logs": [
     {
+      "id": "ge7p5av33",
+      "timestamp": "2026-12-20T03:17:49.547Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "9dh3717bp",
+      "timestamp": "2026-12-20T03:17:49.537Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "57yqqgrcc",
+      "timestamp": "2026-12-20T03:17:48.935Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "3k2ukn7fy",
+      "timestamp": "2026-12-20T03:17:48.926Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "qc4050uby",
       "timestamp": "2026-12-19T23:41:09.832Z",
       "message": "Veritabanına 0 adet yeni haber eklendi.",
@@ -5387,30 +5411,6 @@
       "id": "jwsy4jqzi",
       "timestamp": "2026-12-17T13:36:27.643Z",
       "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
-      "type": "info"
-    },
-    {
-      "id": "penvhb3aw",
-      "timestamp": "2026-12-17T06:22:42.669Z",
-      "message": "Günlük sabah raporu başarıyla gönderildi.",
-      "type": "info"
-    },
-    {
-      "id": "s5t19nzoq",
-      "timestamp": "2026-12-17T06:22:42.419Z",
-      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "1cs1o9swf",
-      "timestamp": "2026-12-17T06:22:41.913Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de otomobil mısır tarla...\"",
-      "type": "info"
-    },
-    {
-      "id": "1ikkbowfq",
-      "timestamp": "2026-12-17T06:22:41.236Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de çıkan ev yangını itf...\"",
       "type": "info"
     }
   ]
