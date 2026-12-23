@@ -4514,6 +4514,24 @@
   },
   "logs": [
     {
+      "id": "x5dm4ee6g",
+      "timestamp": "2026-12-23T01:01:11.078Z",
+      "message": "Tarama hatası: Google News RSS feed error: Status 429",
+      "type": "error"
+    },
+    {
+      "id": "gz7ficw9s",
+      "timestamp": "2026-12-23T01:01:10.625Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "6rnhb7flc",
+      "timestamp": "2026-12-23T01:01:10.616Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "y0hovkay4",
       "timestamp": "2026-12-22T20:56:43.969Z",
       "message": "Nöbetçi eczaneler raporu başarıyla gönderildi.",
@@ -5393,24 +5411,6 @@
       "id": "41faj9mrv",
       "timestamp": "2026-12-19T23:41:09.333Z",
       "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
-      "type": "info"
-    },
-    {
-      "id": "eveezz53x",
-      "timestamp": "2026-12-19T23:41:09.323Z",
-      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
-      "type": "info"
-    },
-    {
-      "id": "okiibhkza",
-      "timestamp": "2026-12-19T20:48:11.858Z",
-      "message": "Telegram bildirimi gönderildi: \"Nusaybin TSO’nın Ankara Temasları sürüyo...\"",
-      "type": "info"
-    },
-    {
-      "id": "vyiuatkcp",
-      "timestamp": "2026-12-19T20:48:11.147Z",
-      "message": "Telegram bildirimi gönderildi: \"Vatan Partisi Mardin Kongresinde Bozan Y...\"",
       "type": "info"
     }
   ]
