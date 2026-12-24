@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "title": "Vefat: Şükrü Bulut",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBa3FPVC1BVVFBQnJnTWRMLXlmZjdTb3oxcXNWRzkwdXUycXZnTGFBQlpOZnMyem5McHhFQ0pKM21pUVhyTVo5bW8zQlVBb2VYMmhLMlFKcTEtdnZkc3g4VjQtMkV4dGp6?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 22:12:07 GMT",
+      "guid": "CBMiaEFVX3lxTFBBa3FPVC1BVVFBQnJnTWRMLXlmZjdTb3oxcXNWRzkwdXUycXZnTGFBQlpOZnMyem5McHhFQ0pKM21pUVhyTVo5bW8zQlVBb2VYMmhLMlFKcTEtdnZkc3g4VjQtMkV4dGp6",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMiaEFVX3lxTFBBa3FPVC1BVVFBQnJnTWRMLXlmZjdTb3oxcXNWRzkwdXUycXZnTGFBQlpOZnMyem5McHhFQ0pKM21pUVhyTVo5bW8zQlVBb2VYMmhLMlFKcTEtdnZkc3g4VjQtMkV4dGp6",
+      "crawledAt": "2026-12-24T01:04:14.967Z"
+    },
+    {
+      "title": "Vefat: Cafer Kino",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RmJ4QzVfaHl0WDVONHlJbGVIanFnRHlIR0dvMDVmMmhnV3JfOVBCbk9TSjZncHU4ZWRpc0tuWDdXSnhyckFwWWZtODQ5QVhXUXVNbFlOaWNYS0djSXdIMHBxRkRudXM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 08:52:34 GMT",
+      "guid": "CBMiZ0FVX3lxTE05RmJ4QzVfaHl0WDVONHlJbGVIanFnRHlIR0dvMDVmMmhnV3JfOVBCbk9TSjZncHU4ZWRpc0tuWDdXSnhyckFwWWZtODQ5QVhXUXVNbFlOaWNYS0djSXdIMHBxRkRudXM",
+      "source": "Kızıltepe Ekspres Haber",
+      "id": "CBMiZ0FVX3lxTE05RmJ4QzVfaHl0WDVONHlJbGVIanFnRHlIR0dvMDVmMmhnV3JfOVBCbk9TSjZncHU4ZWRpc0tuWDdXSnhyckFwWWZtODQ5QVhXUXVNbFlOaWNYS0djSXdIMHBxRkRudXM",
+      "crawledAt": "2026-12-24T01:04:14.967Z"
+    },
+    {
+      "title": "Mardin Kızıltepe'de çarpışan 3 araçtan biri yan yattı, 5 kişi yaralandı",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkoxSnhrT2lUU1pzbU0yRHJhemhubnlmSFhwNW1qemp0Z3piMjVwLW9GOHZWSE5WZjZLZ201SXQyMDVOemtYTGZIRmtLaGlQRWFtVUdZQVdjRE0wVzBuYVlNTUZSVVBpZ0x5bVRrZW9MZ1pQa1Q0M2VsUzFoOHFxc284REtNYnBnYlVPU0Y3aUs5WkZrN0VfcjJsZUM?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "guid": "CBMinAFBVV95cUxNZkoxSnhrT2lUU1pzbU0yRHJhemhubnlmSFhwNW1qemp0Z3piMjVwLW9GOHZWSE5WZjZLZ201SXQyMDVOemtYTGZIRmtLaGlQRWFtVUdZQVdjRE0wVzBuYVlNTUZSVVBpZ0x5bVRrZW9MZ1pQa1Q0M2VsUzFoOHFxc284REtNYnBnYlVPU0Y3aUs5WkZrN0VfcjJsZUM",
+      "source": "Haberler",
+      "id": "CBMinAFBVV95cUxNZkoxSnhrT2lUU1pzbU0yRHJhemhubnlmSFhwNW1qemp0Z3piMjVwLW9GOHZWSE5WZjZLZ201SXQyMDVOemtYTGZIRmtLaGlQRWFtVUdZQVdjRE0wVzBuYVlNTUZSVVBpZ0x5bVRrZW9MZ1pQa1Q0M2VsUzFoOHFxc284REtNYnBnYlVPU0Y3aUs5WkZrN0VfcjJsZUM",
+      "crawledAt": "2026-12-24T01:04:14.967Z"
+    },
+    {
       "title": "Mardin’de takla atan otomobildeki 2 kişi yaralandı",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPci1sMktvbjBULXFfUjMxZEI5OE1KanlmM096MTM1NENnVnpFNDhpRHQzRUJpb0J1WFJRRXUxQ0l0dUhpTTdNenNKYzZJckl5eWFvb21fY05pVV9VQmJvNkI4bkIxaEVJRTFDRUZBNWx4QnJ3aWdhTmRtYTJWZzFuWlpiQmtVMjQ1WTNCOVZHakZCRmktNUFrb2g4RW9jNFpvNDUzQXczc0k?oc=5",
       "pubDate": "Tue, 22 Dec 2026 19:59:42 GMT",
@@ -4472,33 +4499,6 @@
       "source": "Kızıltepe Ekspres Haber",
       "id": "CBMiakFVX3lxTE05clFnQmdVS0hGN0pQczd2Q2RQODhQUjA3QXdmclRoYS1GWnNSZ3ltbW9QSFR6Vk1nd2hWckdVd2JpYjBoakJqN2dyXzdFX0JzbHUwVUtHVTJmT2psUThZeUR6YVBNYmZpYnc",
       "crawledAt": "2026-12-06T17:23:13.929Z"
-    },
-    {
-      "title": "Mardin'de 22 kilo uyuşturucu yakalandı",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxNDgwWXVUQ1I4OXhqcmZ4cWoza0s4eUdpbHNlRktOcUx2RE9nOVQwMGdMYlZnSXdLS3RPTHlob1JrU0ZJOHVTLU5HcmNxT3l5bEdyWVZBUmRCeG9mUFNDQ2lJU1I0d204VXlNNjFZZko4RzFtMjFEYlE2V0Rwdw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 14:12:52 GMT",
-      "guid": "CBMifkFVX3lxTFBxNDgwWXVUQ1I4OXhqcmZ4cWoza0s4eUdpbHNlRktOcUx2RE9nOVQwMGdMYlZnSXdLS3RPTHlob1JrU0ZJOHVTLU5HcmNxT3l5bEdyWVZBUmRCeG9mUFNDQ2lJU1I0d204VXlNNjFZZko4RzFtMjFEYlE2V0Rwdw",
-      "source": "Ensonhaber",
-      "id": "CBMifkFVX3lxTFBxNDgwWXVUQ1I4OXhqcmZ4cWoza0s4eUdpbHNlRktOcUx2RE9nOVQwMGdMYlZnSXdLS3RPTHlob1JrU0ZJOHVTLU5HcmNxT3l5bEdyWVZBUmRCeG9mUFNDQ2lJU1I0d204VXlNNjFZZko4RzFtMjFEYlE2V0Rwdw",
-      "crawledAt": "2026-12-06T17:23:13.929Z"
-    },
-    {
-      "title": "Namağlup Malatya Yeşilyurtspor Kızıltepe’de! Mazıdağı Fosfatspor maçı saat kaçta, hangi kanalda?",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTGhiYmN5Um1kWTRQR0Nfa2JxX085Zk90VjVJVFp2NkdvRVpFMGdFb1FTSUVONWhRSzFFdjFIdE1KMmhOb1BYamFEbF9tNzlnZmxMTVhMVG1GMHZ3MWVjLVp2ZzJCcUlBSkVzbE56ZVlMRmg3OTlNUEh4dFM2alNMR0xRR3BadXhVSEFBdkNGYVI4YUlVeWdDR294SUNLbUJCRV9JVUgzcmxVUHFwMWVrdDN1bm0zZ1I2ZDBMT0wtV1c?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 07:29:00 GMT",
-      "guid": "CBMiwAFBVV95cUxNTGhiYmN5Um1kWTRQR0Nfa2JxX085Zk90VjVJVFp2NkdvRVpFMGdFb1FTSUVONWhRSzFFdjFIdE1KMmhOb1BYamFEbF9tNzlnZmxMTVhMVG1GMHZ3MWVjLVp2ZzJCcUlBSkVzbE56ZVlMRmg3OTlNUEh4dFM2alNMR0xRR3BadXhVSEFBdkNGYVI4YUlVeWdDR294SUNLbUJCRV9JVUgzcmxVUHFwMWVrdDN1bm0zZ1I2ZDBMT0wtV1c",
-      "source": "Bu Sabah Malatya",
-      "id": "CBMiwAFBVV95cUxNTGhiYmN5Um1kWTRQR0Nfa2JxX085Zk90VjVJVFp2NkdvRVpFMGdFb1FTSUVONWhRSzFFdjFIdE1KMmhOb1BYamFEbF9tNzlnZmxMTVhMVG1GMHZ3MWVjLVp2ZzJCcUlBSkVzbE56ZVlMRmg3OTlNUEh4dFM2alNMR0xRR3BadXhVSEFBdkNGYVI4YUlVeWdDR294SUNLbUJCRV9JVUgzcmxVUHFwMWVrdDN1bm0zZ1I2ZDBMT0wtV1c",
-      "crawledAt": "2026-12-06T17:23:13.929Z"
-    },
-    {
-      "title": "Mardin Kızıltepe'de Gerçekleşen Operasyonda 22 Kilogram Uyuşturucu Ele Geçirildi",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGZDTFc5ajhZRnU1WUlPX2hGZk5jbTVJQ0JaMHl5M0hTbDhfOHhEaHZrWU5xZ0JJREhTUFphc2pEd1ozV2FoUkZ4RXljdHpDeGxpRFNvcWU2NE0xc2g5a0RSajE2Z0ROWFBwOTBaeWhQWGdZZjdiUGFWbEpHTTVmMEpXNWdkRzRkdnhLb0RuMmtacWIyVkd3NG1pMzlGX1B2NERUcHdia0VPVl9FRTJrZy0tX2pxdmZOQlpZYdIBV0FVX3lxTE5WWlJGQU1JRDBwTjNBdDZlU25KallSemROX1gyRkluWjZ1VUw2RnFqVGFQM05SV05IVFZ6ek5MVHNtUjNyRFF5WUZzVVh2VW9xUnBsNjZFYw?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 14:03:00 GMT",
-      "guid": "CBMivAFBVV95cUxQeGZDTFc5ajhZRnU1WUlPX2hGZk5jbTVJQ0JaMHl5M0hTbDhfOHhEaHZrWU5xZ0JJREhTUFphc2pEd1ozV2FoUkZ4RXljdHpDeGxpRFNvcWU2NE0xc2g5a0RSajE2Z0ROWFBwOTBaeWhQWGdZZjdiUGFWbEpHTTVmMEpXNWdkRzRkdnhLb0RuMmtacWIyVkd3NG1pMzlGX1B2NERUcHdia0VPVl9FRTJrZy0tX2pxdmZOQlpZYdIBV0FVX3lxTE5WWlJGQU1JRDBwTjNBdDZlU25KallSemROX1gyRkluWjZ1VUw2RnFqVGFQM05SV05IVFZ6ek5MVHNtUjNyRFF5WUZzVVh2VW9xUnBsNjZFYw",
-      "source": "Mersin Haber",
-      "id": "CBMivAFBVV95cUxQeGZDTFc5ajhZRnU1WUlPX2hGZk5jbTVJQ0JaMHl5M0hTbDhfOHhEaHZrWU5xZ0JJREhTUFphc2pEd1ozV2FoUkZ4RXljdHpDeGxpRFNvcWU2NE0xc2g5a0RSajE2Z0ROWFBwOTBaeWhQWGdZZjdiUGFWbEpHTTVmMEpXNWdkRzRkdnhLb0RuMmtacWIyVkd3NG1pMzlGX1B2NERUcHdia0VPVl9FRTJrZy0tX2pxdmZOQlpZYdIBV0FVX3lxTE5WWlJGQU1JRDBwTjNBdDZlU25KallSemROX1gyRkluWjZ1VUw2RnFqVGFQM05SV05IVFZ6ek5MVHNtUjNyRFF5WUZzVVh2VW9xUnBsNjZFYw",
-      "crawledAt": "2026-12-06T17:23:13.929Z"
     }
   ],
   "settings": {
@@ -4513,6 +4513,54 @@
     "lastPharmaciesDate": "2026-12-23"
   },
   "logs": [
+    {
+      "id": "10u6xqlkk",
+      "timestamp": "2026-12-24T01:04:16.777Z",
+      "message": "Telegram bildirimi gönderildi: \"Vefat: Şükrü Bulut...\"",
+      "type": "info"
+    },
+    {
+      "id": "il26dgt04",
+      "timestamp": "2026-12-24T01:04:16.130Z",
+      "message": "Telegram bildirimi gönderildi: \"Vefat: Cafer Kino...\"",
+      "type": "info"
+    },
+    {
+      "id": "y45vh0xue",
+      "timestamp": "2026-12-24T01:04:15.488Z",
+      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de çarpışan 3 araçtan b...\"",
+      "type": "info"
+    },
+    {
+      "id": "ioj6g00di",
+      "timestamp": "2026-12-24T01:04:14.973Z",
+      "message": "3 adet yeni haber için bildirimler gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "db7sn8w57",
+      "timestamp": "2026-12-24T01:04:14.970Z",
+      "message": "Veritabanına 3 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "6z9tuac66",
+      "timestamp": "2026-12-24T01:04:14.960Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "mpaqm987y",
+      "timestamp": "2026-12-24T01:04:14.423Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "6chyb6z7d",
+      "timestamp": "2026-12-24T01:04:14.415Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "jvnmhl657",
       "timestamp": "2026-12-23T20:50:36.711Z",
@@ -5363,54 +5411,6 @@
       "id": "4milpu025",
       "timestamp": "2026-12-21T18:04:02.165Z",
       "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
-      "type": "info"
-    },
-    {
-      "id": "5t3j1wpg8",
-      "timestamp": "2026-12-21T08:25:02.740Z",
-      "message": "Günlük sabah raporu başarıyla gönderildi.",
-      "type": "info"
-    },
-    {
-      "id": "eoca22hid",
-      "timestamp": "2026-12-21T08:25:02.213Z",
-      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "anomxm21p",
-      "timestamp": "2026-12-21T08:25:01.705Z",
-      "message": "Telegram bildirimi gönderildi: \"Ceylanpınar-Kızıltepe Yolunda Trafik Kaz...\"",
-      "type": "info"
-    },
-    {
-      "id": "yryfiz5p4",
-      "timestamp": "2026-12-21T08:25:01.069Z",
-      "message": "Telegram bildirimi gönderildi: \"TEKERLEKLİ BASKETÇİLER KIZILTEPE ENGELİN...\"",
-      "type": "info"
-    },
-    {
-      "id": "s6uhla3yg",
-      "timestamp": "2026-12-21T08:25:00.435Z",
-      "message": "Telegram bildirimi gönderildi: \"Evlilik teklifini reddetti, zorla kaçırı...\"",
-      "type": "info"
-    },
-    {
-      "id": "pv7oiih2b",
-      "timestamp": "2026-12-21T08:25:00.080Z",
-      "message": "3 adet yeni haber için bildirimler gönderiliyor...",
-      "type": "info"
-    },
-    {
-      "id": "p1adhq02i",
-      "timestamp": "2026-12-21T08:25:00.074Z",
-      "message": "Veritabanına 3 adet yeni haber eklendi.",
-      "type": "info"
-    },
-    {
-      "id": "oo8mbt194",
-      "timestamp": "2026-12-21T08:25:00.051Z",
-      "message": "Tarama tamamlandı. Google News üzerinde 100 adet haber başlığı bulundu.",
       "type": "info"
     }
   ]
