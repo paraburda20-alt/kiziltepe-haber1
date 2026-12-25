@@ -4510,9 +4510,45 @@
     "discordWebhook": "",
     "enableDiscord": false,
     "lastMorningReportDate": "2026-12-25",
-    "lastPharmaciesDate": "2026-12-24"
+    "lastPharmaciesDate": "2026-12-25"
   },
   "logs": [
+    {
+      "id": "d6p4fxjaf",
+      "timestamp": "2026-12-25T20:44:10.192Z",
+      "message": "Nöbetçi eczaneler raporu başarıyla gönderildi.",
+      "type": "info"
+    },
+    {
+      "id": "vly91e0ee",
+      "timestamp": "2026-12-25T20:44:09.557Z",
+      "message": "Günlük nöbetçi eczaneler raporu (Kızıltepe Nöbetçi Eczaneleri) gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "fgbfauazf",
+      "timestamp": "2026-12-25T20:44:09.549Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "v3bmu1iew",
+      "timestamp": "2026-12-25T20:44:09.536Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 102 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "5373e1v6a",
+      "timestamp": "2026-12-25T20:44:08.966Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "jckk15crv",
+      "timestamp": "2026-12-25T20:44:08.954Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "dxz8j1qhw",
       "timestamp": "2026-12-25T15:24:51.210Z",
@@ -5375,42 +5411,6 @@
       "id": "9h5uldpds",
       "timestamp": "2026-12-22T20:56:29.321Z",
       "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
-      "type": "info"
-    },
-    {
-      "id": "khzxxnod5",
-      "timestamp": "2026-12-22T20:56:29.308Z",
-      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
-      "type": "info"
-    },
-    {
-      "id": "41s3gyu5m",
-      "timestamp": "2026-12-22T15:12:06.512Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de yıkımı yapılan metruk binanın ...\"",
-      "type": "info"
-    },
-    {
-      "id": "oymuu3ygj",
-      "timestamp": "2026-12-22T15:12:05.838Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de kaçakçılık operasyonlarında 3 ...\"",
-      "type": "info"
-    },
-    {
-      "id": "ajwjni6e5",
-      "timestamp": "2026-12-22T15:12:05.151Z",
-      "message": "Telegram bildirimi gönderildi: \"Vefat: Halil Aydın...\"",
-      "type": "info"
-    },
-    {
-      "id": "lt8de36h3",
-      "timestamp": "2026-12-22T15:12:04.467Z",
-      "message": "Telegram bildirimi gönderildi: \"Kızıltepe'de bina çöktü... Ekipler sevk ...\"",
-      "type": "info"
-    },
-    {
-      "id": "ht15fay35",
-      "timestamp": "2026-12-22T15:12:03.799Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de metruk binanın duvar...\"",
       "type": "info"
     }
   ]
