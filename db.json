@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "title": "Mardin'de kaçakçılık operasyonlarında 3 şüpheli yakalandı",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTdZTG5FYVFvN3RUZ1lnMXYzcF9VZkJERU5HY19oMEZOX0h6S0R4SUMxTjhwbDA0ZmVwQkRMYWU4dFg2RmxBUldyd1NhM29GTDlLM3BBZVBnaEUzdThTVldsZDk4NFg0WkJtcE5EVjRlcV9KcEI2dGh3LVRWY3Bqd2RiYkZVdlZPRUdDTGJxYkI2N3FWMERQd3ZBbzRnSUV2czBWdjQxLXE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 08:40:40 GMT",
+      "guid": "CBMiqAFBVV95cUxNaTdZTG5FYVFvN3RUZ1lnMXYzcF9VZkJERU5HY19oMEZOX0h6S0R4SUMxTjhwbDA0ZmVwQkRMYWU4dFg2RmxBUldyd1NhM29GTDlLM3BBZVBnaEUzdThTVldsZDk4NFg0WkJtcE5EVjRlcV9KcEI2dGh3LVRWY3Bqd2RiYkZVdlZPRUdDTGJxYkI2N3FWMERQd3ZBbzRnSUV2czBWdjQxLXE",
+      "source": "Hürriyet",
+      "id": "CBMiqAFBVV95cUxNaTdZTG5FYVFvN3RUZ1lnMXYzcF9VZkJERU5HY19oMEZOX0h6S0R4SUMxTjhwbDA0ZmVwQkRMYWU4dFg2RmxBUldyd1NhM29GTDlLM3BBZVBnaEUzdThTVldsZDk4NFg0WkJtcE5EVjRlcV9KcEI2dGh3LVRWY3Bqd2RiYkZVdlZPRUdDTGJxYkI2N3FWMERQd3ZBbzRnSUV2czBWdjQxLXE",
+      "crawledAt": "2026-12-25T15:24:50.663Z"
+    },
+    {
       "title": "Kızıltepe’nin sorunları ve çözüm önerileri maşaya yatırıldı",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHlxLUFoQTJ2Nmd6dHRDVERjd1paSUlRclpjTDlnVHV6TFd3YUdnZDdaUnlnTXlfcy1zOXhJaEFqeWU3eUhYV1g2RFFqazR4TDdkQno1b3lEVHZLc21aaTZRU19HOE12cnc4S3JlR1FhSVVpRUpCc01BSGlZNmQ0aGhxY1VyOUV1RDJxTzJrWENXUGJFSlktYzBVcUgtRWM?oc=5",
       "pubDate": "Thu, 24 Dec 2026 20:35:05 GMT",
@@ -4490,15 +4499,6 @@
       "source": "Kızıltepe Ekspres Haber",
       "id": "CBMibkFVX3lxTFBidGRUTFJ0bEFxX2loWlExNzR4OHNRRk1IcU9jZktqdTRUbDdzNFpuNll3dHdPZTZpR0hqRlJBSGthb3ZfOGxDTzJEbHlWUC1Ebng1QlVhTkRNdU1jb0tFdTBjaVJDYTQ4dzJ0ckZn",
       "crawledAt": "2026-12-07T05:47:27.444Z"
-    },
-    {
-      "title": "Çok sayıda kaçak ürün ele geçirildi",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdWhGYkY2UVN5Vzk0aVhqNkRtUGhSU0x0V0xOTVc4d0k4NXRyMmc4SU5YWjlUMGF0TjJWNHUzbGprTU5Ha2ItRlpJUmh1RTZ1d3hITDdEVDNVR1d0ck02QjNGWWJPWkJzS2FVd0hHQ0ZEZF9KWXdJbkFSOTlocG5TNg?oc=5",
-      "pubDate": "Sun, 06 Dec 2026 12:50:43 GMT",
-      "guid": "CBMigAFBVV95cUxOdWhGYkY2UVN5Vzk0aVhqNkRtUGhSU0x0V0xOTVc4d0k4NXRyMmc4SU5YWjlUMGF0TjJWNHUzbGprTU5Ha2ItRlpJUmh1RTZ1d3hITDdEVDNVR1d0ck02QjNGWWJPWkJzS2FVd0hHQ0ZEZF9KWXdJbkFSOTlocG5TNg",
-      "source": "Kızıltepe Ekspres Haber",
-      "id": "CBMigAFBVV95cUxOdWhGYkY2UVN5Vzk0aVhqNkRtUGhSU0x0V0xOTVc4d0k4NXRyMmc4SU5YWjlUMGF0TjJWNHUzbGprTU5Ha2ItRlpJUmh1RTZ1d3hITDdEVDNVR1d0ck02QjNGWWJPWkJzS2FVd0hHQ0ZEZF9KWXdJbkFSOTlocG5TNg",
-      "crawledAt": "2026-12-07T05:47:27.444Z"
     }
   ],
   "settings": {
@@ -4513,6 +4513,42 @@
     "lastPharmaciesDate": "2026-12-24"
   },
   "logs": [
+    {
+      "id": "dxz8j1qhw",
+      "timestamp": "2026-12-25T15:24:51.210Z",
+      "message": "Telegram bildirimi gönderildi: \"Mardin'de kaçakçılık operasyonlarında 3 ...\"",
+      "type": "info"
+    },
+    {
+      "id": "aeukwy3zl",
+      "timestamp": "2026-12-25T15:24:50.852Z",
+      "message": "1 adet yeni haber için bildirimler gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "yjbq4jqzm",
+      "timestamp": "2026-12-25T15:24:50.772Z",
+      "message": "Veritabanına 1 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "bdlzc9cgp",
+      "timestamp": "2026-12-25T15:24:50.528Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 101 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "8siwef5wg",
+      "timestamp": "2026-12-25T15:24:50.013Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "fm3oku1di",
+      "timestamp": "2026-12-25T15:24:50.001Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "1d0g73xg5",
       "timestamp": "2026-12-25T07:51:37.607Z",
@@ -5375,42 +5411,6 @@
       "id": "ht15fay35",
       "timestamp": "2026-12-22T15:12:03.799Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de metruk binanın duvar...\"",
-      "type": "info"
-    },
-    {
-      "id": "40rxm0vuy",
-      "timestamp": "2026-12-22T15:12:03.114Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de kaçakçılık operasyonunda 3 şüp...\"",
-      "type": "info"
-    },
-    {
-      "id": "fo2jox45o",
-      "timestamp": "2026-12-22T15:12:02.439Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de metruk binanın duvar...\"",
-      "type": "info"
-    },
-    {
-      "id": "icjpi9m1q",
-      "timestamp": "2026-12-22T15:12:01.601Z",
-      "message": "Telegram bildirimi gönderildi: \"Kızıltepe de “Sağlıklı Çocuk, Sağlıklı G...\"",
-      "type": "info"
-    },
-    {
-      "id": "79e6j519m",
-      "timestamp": "2026-12-22T15:12:00.816Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin’de yıkımı süren metruk binanın du...\"",
-      "type": "info"
-    },
-    {
-      "id": "e6eyeywts",
-      "timestamp": "2026-12-22T15:12:00.045Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin'de yıkımı yapılan metruk binanın ...\"",
-      "type": "info"
-    },
-    {
-      "id": "fhvakherk",
-      "timestamp": "2026-12-22T15:11:59.320Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin’de kaçakçılık operasyonlarında 3 ...\"",
       "type": "info"
     }
   ]
