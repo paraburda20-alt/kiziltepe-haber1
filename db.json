@@ -4514,6 +4514,30 @@
   },
   "logs": [
     {
+      "id": "61p450py8",
+      "timestamp": "2026-12-28T00:29:53.798Z",
+      "message": "Veritabanına 0 adet yeni haber eklendi.",
+      "type": "info"
+    },
+    {
+      "id": "bjcs9cl6d",
+      "timestamp": "2026-12-28T00:29:53.788Z",
+      "message": "Tarama tamamlandı. Google News üzerinde 102 adet haber başlığı bulundu.",
+      "type": "info"
+    },
+    {
+      "id": "wf6qylmll",
+      "timestamp": "2026-12-28T00:29:53.349Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "5t77nnvkb",
+      "timestamp": "2026-12-28T00:29:53.341Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
+    {
       "id": "hk4c4i8z6",
       "timestamp": "2026-12-27T20:51:52.612Z",
       "message": "Telegram bildirimi gönderildi: \"Kızıltepe'de İmam Hatip Lisesi öğrencile...\"",
@@ -5387,30 +5411,6 @@
       "id": "n7941on88",
       "timestamp": "2026-12-24T15:20:20.404Z",
       "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de üç otomobil çarpıştı...\"",
-      "type": "info"
-    },
-    {
-      "id": "bxfulg6kc",
-      "timestamp": "2026-12-24T15:20:19.754Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe'de üç otomobil çarpıştı...\"",
-      "type": "info"
-    },
-    {
-      "id": "crrbjgqa6",
-      "timestamp": "2026-12-24T15:20:19.078Z",
-      "message": "Telegram bildirimi gönderildi: \"Kale’m Ailem Resim Sergisinin açılışı ya...\"",
-      "type": "info"
-    },
-    {
-      "id": "bwbahwjrj",
-      "timestamp": "2026-12-24T15:20:18.351Z",
-      "message": "Telegram bildirimi gönderildi: \"Mardin Kızıltepe de su altında kaldı...\"",
-      "type": "info"
-    },
-    {
-      "id": "g7986qamp",
-      "timestamp": "2026-12-24T15:20:17.703Z",
-      "message": "Telegram bildirimi gönderildi: \"Yıkımı yapılan metruk binanın duvarı, iş...\"",
       "type": "info"
     }
   ]
