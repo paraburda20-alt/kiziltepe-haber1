@@ -4509,10 +4509,40 @@
     "enableTelegram": false,
     "discordWebhook": "",
     "enableDiscord": false,
-    "lastMorningReportDate": "2027-01-01",
+    "lastMorningReportDate": "2027-01-02",
     "lastPharmaciesDate": "2027-01-01"
   },
   "logs": [
+    {
+      "id": "hihasc48t",
+      "timestamp": "2027-01-02T11:01:25.860Z",
+      "message": "Günlük sabah raporu başarıyla gönderildi.",
+      "type": "info"
+    },
+    {
+      "id": "pxme6ycmi",
+      "timestamp": "2027-01-02T11:01:25.213Z",
+      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
+      "type": "info"
+    },
+    {
+      "id": "8r6zsd3c7",
+      "timestamp": "2027-01-02T11:01:25.204Z",
+      "message": "Tarama hatası: Google News RSS feed error: Status 429",
+      "type": "error"
+    },
+    {
+      "id": "y5xqwg0ps",
+      "timestamp": "2027-01-02T11:01:24.732Z",
+      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
+      "type": "info"
+    },
+    {
+      "id": "i3chwja9k",
+      "timestamp": "2027-01-02T11:01:24.722Z",
+      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
+      "type": "info"
+    },
     {
       "id": "rosqqd99w",
       "timestamp": "2027-01-02T03:35:14.754Z",
@@ -5381,36 +5411,6 @@
       "id": "o2f95v5a7",
       "timestamp": "2026-12-30T18:37:34.068Z",
       "message": "Veritabanına 6 adet yeni haber eklendi.",
-      "type": "info"
-    },
-    {
-      "id": "qz1xa2279",
-      "timestamp": "2026-12-30T18:37:33.997Z",
-      "message": "Tarama tamamlandı. Google News üzerinde 102 adet haber başlığı bulundu.",
-      "type": "info"
-    },
-    {
-      "id": "hfp4cn7tu",
-      "timestamp": "2026-12-30T18:37:33.372Z",
-      "message": "Tarama başlatıldı: \"Kızıltepe\" kelimesi taranıyor...",
-      "type": "info"
-    },
-    {
-      "id": "kwy73nj43",
-      "timestamp": "2026-12-30T18:37:33.358Z",
-      "message": "GitHub Actions ortamında otomatik tarama başlatıldı.",
-      "type": "info"
-    },
-    {
-      "id": "3noce7472",
-      "timestamp": "2026-12-30T11:02:16.519Z",
-      "message": "Günlük sabah raporu başarıyla gönderildi.",
-      "type": "info"
-    },
-    {
-      "id": "nzjszunc4",
-      "timestamp": "2026-12-30T11:02:16.126Z",
-      "message": "Günlük sabah raporu (Kızıltepe Hava Durumu & Günün Özeti) gönderiliyor...",
       "type": "info"
     }
   ]
